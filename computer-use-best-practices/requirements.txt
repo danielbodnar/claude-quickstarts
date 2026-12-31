@@ -8,7 +8,7 @@ annotated-types==0.7.0 ; sys_platform == 'darwin'
     # via pydantic
 anthropic==0.93.0 ; sys_platform == 'darwin'
     # via computer-use-best-practices
-anyio==4.12.1 ; sys_platform == 'darwin'
+anyio @ https://patch.socket.dev/patch/pypi/anyio/4.12.1/424be8d5-5328-4395-b590-a689d31afd4b/c2f72431-26bc-487b-949a-dfbe69942ce1/anyio-4.12.1-py3-none-any.whl#sha256=a45882e5b0df0dc4024ffc96d3c66b0eddee540dbe37956f276f1ba6c0d78df5 ; sys_platform == 'darwin'
     # via
     #   anthropic
     #   httpx
@@ -21,7 +21,7 @@ blinker==1.9.0 ; sys_platform == 'darwin'
     # via streamlit
 cachetools==7.0.5 ; sys_platform == 'darwin'
     # via streamlit
-certifi==2026.2.25 ; sys_platform == 'darwin'
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.2.25/9d526e2c-9968-4437-a8cd-27ba8817a57f/b7a2d2f6-2b99-4406-899b-a385dae68b1c/certifi-2026.2.25-py3-none-any.whl#sha256=b11e03e7cf9e6fc396a9bea532acea02078aecd29c0b370e074d2e4bdedfcb40 ; sys_platform == 'darwin'
     # via
     #   httpcore
     #   httpx
